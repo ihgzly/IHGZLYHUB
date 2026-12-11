@@ -16,6 +16,11 @@ All items are open. Roles identify proposed reviewers. P0 blocks reuse of the af
 | R10 | P1 · Android | Earlier CI cannot certify current devices, package ownership or release signing. | Record fresh per-client CI, dependency checks, package identities, signed-device acceptance and privacy declaration review. Confirm store access without committing keys. |
 | R11 | P2 · Product | Shop, courier, payment, transport and iOS readiness is unresolved. | Require separate contract, operational, privacy and rollback evidence per capability. Validate financial flows in sandbox and confirm iOS ownership first. |
 
+## 11 December follow-up
+
+- R01–R04 remain open. [Phase 1 checks](phase-1.md) confirmed selected denials and identified a catalog role mismatch. Track draft access under R04 until a two-account staging test establishes the intended behavior.
+- R05 has [two verified Provider copies](provider-preservation.md) in restricted workspace storage. Confirm independent retention. The other archives remain outstanding.
+
 ## Review procedure
 
 Update each item through a pull request with reviewer, date, tested revision, sanitized evidence, residual risk and next action. Treat missing proof as open. The first review should cover R01–R04 while release engineering addresses R05 before the earliest expiry.
