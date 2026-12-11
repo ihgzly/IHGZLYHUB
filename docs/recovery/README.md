@@ -36,7 +36,7 @@ These are dated observations from the read-only assessment. Recheck before relyi
 
 GitHub returned successful Customer build and privacy jobs, Provider build and launch jobs, and HostM routes checks for runs 48854253939, 48857092357, 48866541166 and 48867384202. These results belong to earlier checkpoints. Rebuild each selected revision before acceptance.
 
-Selected GitHub Actions archive metadata below records UTC expiry and SHA-256. The archives have not been independently downloaded, rehashed or preserved. Prioritize the two Provider previews before **18 December 2026 at 19:22 UTC**.
+Selected GitHub Actions archive metadata below records UTC expiry and SHA-256. Both Provider previews were [downloaded and verified](provider-preservation.md). Confirm durable backup before **18 December 2026 at 19:22 UTC**. Customer and HostM archives remain unverified.
 
 | Run | Artifact | Expiry (UTC, 2026) | GitHub archive SHA-256 |
 | --- | --- | --- | --- |
@@ -50,4 +50,4 @@ Selected GitHub Actions archive metadata below records UTC expiry and SHA-256. T
 1. In a read-only clone for each source, run `git ls-tree -r --name-only <linked-sha>`. Inspect individual files with `git show <linked-sha>:<path>`. Pipe each HostM JavaScript file to `node --check --input-type=module`.
 2. Compare the linked run jobs and artifact metadata with the table. Record any expiry or mismatch. Keep binaries and sensitive evidence outside Git.
 3. On staging only, compare migration, function, advisor and table listings. Count public policies with `SELECT count(*), count(DISTINCT tablename) FROM pg_policies WHERE schemaname = 'public';`. Check the admin dependency with `SELECT to_regprocedure('public.ihgzly_admin_overview()');`. Record aggregates only.
-4. Preserve expiring evidence in approved restricted storage. Open the next review for role isolation tests and privacy controls before importing executable components.
+4. Preserve expiring evidence in approved restricted storage. Review the [Phase 1 staging results](phase-1.md) before importing executable components.
