@@ -1,40 +1,15 @@
 # IhgZly Codex Engineering Handoff
 
 Date: 2026-12-11
-Owner: Basem Ekladious (Sam)
 Status: Recovery and modernization
 
 ## Objective
 
 Rebuild IhgZly as a secure, modern multi-service platform while preserving verified business rules and using the legacy applications only as historical evidence.
 
-## Verified connected resources
+## Repository and authorized resources
 
-### GitHub
-
-- `ihgzly/IHGZLYHUB` — proposed authoritative recovery and modernization repository.
-- `ihgzly/apk` — legacy customer Android application; evidence only.
-- `ihgzly/providers` — legacy provider material; evidence only.
-- `ihgzly/ihgzly` — empty public repository; do not use as the source of truth.
-- `ihgzly/alertdna` — separate project; exclude from IhgZly work.
-
-### Vercel
-
-- Project: `ihgzly-web`
-- Project ID: `prj_40zS8sKvaGtnIIF5Kl7GAvNuZ0JW`
-- Framework: Next.js
-- Current production deployment: `dpl_a4NvjvsT9i2fQYwQdTFMo4DZCW9X`
-- Current public domain: `ihgzly-web.vercel.app`
-- The deployment contains recoverable source paths under `src/`, but the Vercel project is not currently Git-linked.
-
-### Supabase
-
-- Project: `Ihgzly new`
-- Project ref: `utkfhqdybcrosjcqntnx`
-- Region: `us-east-2`
-- Status observed during handoff: `ACTIVE_HEALTHY`
-- PostgreSQL: 17
-- Treat this as staging until production approval is explicitly recorded.
+IHGZLYHUB is a public coordination repository. It currently contains engineering handoff documentation, not a buildable client. Do not upload proprietary source, private infrastructure identifiers, account details, internal recovery evidence or credentials here. Use the verified private IhgZly engineering repositories and owner-authorized staging services for all implementation. Preserve existing active recovery branches, source history and app identities; do not treat all recovered code as merely historical or create a competing source of truth. The current private recovery evidence is maintained separately and takes precedence over stale descriptions. Do not mix unrelated projects or accounts.
 
 ## Historical product structure
 
@@ -65,21 +40,19 @@ The original backend was destroyed. Do not assume legacy endpoints, credentials,
 - Treat health, prescription, identity, location, and payment data as sensitive.
 - Require explicit owner approval before production deployment or store submission.
 
-## First Codex assignment
+## Next Codex assignment
 
-1. Inventory the connected repositories without modifying their default branches.
-2. Recover the current `ihgzly-web` source from the verified Vercel deployment.
-3. Determine what can be reused safely from `apk` and `providers`.
-4. Inspect the staging Supabase schema, RLS policies, authentication, security advisors, and logs read-only.
-5. Produce a component map covering customer, provider, shop, admin, API, database, website, and release pipelines.
-6. Run dependency and build checks in an isolated environment.
-7. Document missing source, credentials, services, and business-rule decisions.
-8. Propose a phased architecture and recovery plan.
-9. Make no production changes during this assignment.
+1. Reconcile the current private recovery branch heads, already-merged work, existing test evidence, and current configuration before any edit. Do not reproduce completed inventory or unchanged tests.
+2. Review the owner-authorized Apple release handoff in the private engineering context. Preserve original Customer and Provider store records and exact bundle identifiers; never create duplicate listings. Confirm actual App Review messages; do not invent feedback or publish private evidence.
+3. Locate authorized editable iOS source or establish a compatible private implementation from verified backend contracts. Verify Xcode and iOS SDK submission minimums against [Apple's official requirements](https://developer.apple.com/support/upcoming-requirements/), plus [App Store Improvements](https://developer.apple.com/help/app-review/safe-and-trusted-store/app-store-improvements), [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), [in-app account deletion](https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/) and [third-party SDK privacy requirements](https://developer.apple.com/support/third-party-SDK-requirements/).
+4. Prioritize current verified release gates, not speculative future features. Align authentication, role authorization, customer/service booking, exact branch-level ordering, provider fulfillment, merchant/admin workflow, idempotent retries, shared status, deletion, Arabic/English and security across Android, iOS, web and backend. Implement only operationally supported features.
+5. Use staged synthetic acceptance and reproducible build checks; reconcile privacy labels/manifests, required-reason APIs, review access, age rating, region eligibility, the exact signed app identity and current signing requirements before any submission. Report actual evidence, not assumptions.
+6. Do not enable new account access, create signing/API credentials, spend, deploy, or submit to stores without applicable specific owner approval. No concurrent duplicate workers; keep the existing stage-gated automation and protected records.
+7. If Codex Cloud environment setup is not yet complete, state that dependency accurately; continue independent authorized work with existing tools.
 
 ## Completion evidence
 
-The initial handoff phase is complete only when Codex provides:
+A completed engineering stage requires:
 
 - Repository inventory
 - Reproducible build results
